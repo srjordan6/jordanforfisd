@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Stephen Jordan for Frisco ISD</title>
+<link>https://jordanforfisd.com/</link>
+<atom:link href="https://jordanforfisd.com/feed.xml" rel="self" type="application/rss+xml"/>
+<description>Updates from Stephen Jordan's campaign site.</description>
+<language>en-us</language>
+<item><title>How we check facts</title><link>https://jordanforfisd.com/how-we-check</link><guid>https://jordanforfisd.com/how-we-check</guid><pubDate>Sun, 29 Nov 2026 02:00:00 GMT</pubDate><description>How every number on the site is sourced, how AI is used, and a public corrections log.</description></item>
+<item><title>Board independence: 13 months of trustee votes</title><link>https://jordanforfisd.com/#independence</link><guid>https://jordanforfisd.com/#independence-2026-11-25</guid><pubDate>Wed, 25 Nov 2026 20:00:00 GMT</pubDate><description>Of 121 recorded Board votes from October 2025 to October 2026, 112 were unanimous.</description></item>
+</channel>
+</rss>
