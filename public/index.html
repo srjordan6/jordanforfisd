@@ -136,7 +136,8 @@ main section{padding:clamp(4.5rem,10vw,8rem) var(--gutter)}
 .ledger .code{color:var(--ink-2);display:inline-block;width:2.2rem}
 .ledger tfoot td,.ledger tfoot th{font-weight:700;border-top:2px solid var(--ink);border-bottom:0}
 .ledger .gap td,.ledger .gap th{font-weight:400;color:var(--ink-2)}
-.tablewrap{overflow-x:auto}
+.tablewrap{overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch}
+.split>div{min-width:0}
 .ledger tr.sel th,.ledger tr.sel td{background:#FBF1CF}
 
 /* issues */
@@ -432,6 +433,15 @@ footer a{color:#D7DEE3}
         <li><strong>Do it ourselves before hiring consultants</strong>Before any consulting contract goes to the Board, the administration shows why staff using AI tools can't do the work. Every consulting contract over $50,000 gets that test.</li>
         <li><strong>Vendors that work with AI, or don't renew</strong>Every software vendor must fully support AI: open data access, secure integrations, and published AI features, or the District plans its replacement at renewal.</li>
       </ol>
+      <div class="fact" style="margin:1rem 0">
+        <h3 style="margin-top:0">What AI could pay for</h3>
+        <p>Every teacher stays. If AI takes over paperwork outside the classroom, my estimate is that Frisco ISD could need about 470 to 970 fewer non-teaching positions, reached over three to five years by not refilling jobs as people leave, not by layoffs.</p>
+        <div class="tablewrap"><table class="mini" style="width:100%;border-collapse:collapse;font-size:.9rem;margin:.4rem 0 .8rem">
+          <thead><tr><th style="text-align:left;border-bottom:1px solid var(--rule);padding:.25rem 0 .25rem 0;vertical-align:bottom">Staff group</th><th style="text-align:right;border-bottom:1px solid var(--rule);padding:.25rem 0 .25rem .75rem;vertical-align:bottom">Staff now</th><th style="text-align:right;border-bottom:1px solid var(--rule);padding:.25rem 0 .25rem .75rem;vertical-align:bottom">Share AI could absorb</th><th style="text-align:right;border-bottom:1px solid var(--rule);padding:.25rem 0 .25rem .75rem;vertical-align:bottom">Positions</th></tr></thead>
+          <tbody><tr><td>Professional support (coaching, curriculum, library, specialists)</td><td style="text-align:right;padding-left:.75rem;white-space:nowrap">928</td><td style="text-align:right;padding-left:.75rem;white-space:nowrap">20% to 35%</td><td style="text-align:right;padding-left:.75rem;white-space:nowrap">185 to 325</td></tr><tr><td>Office and clerical staff</td><td style="text-align:right;padding-left:.75rem;white-space:nowrap">1,468</td><td style="text-align:right;padding-left:.75rem;white-space:nowrap">10% to 25%</td><td style="text-align:right;padding-left:.75rem;white-space:nowrap">145 to 365</td></tr><tr><td>Office and clerical aides</td><td style="text-align:right;padding-left:.75rem;white-space:nowrap">613</td><td style="text-align:right;padding-left:.75rem;white-space:nowrap">15% to 30%</td><td style="text-align:right;padding-left:.75rem;white-space:nowrap">90 to 185</td></tr><tr><td>Campus administration</td><td style="text-align:right;padding-left:.75rem;white-space:nowrap">211</td><td style="text-align:right;padding-left:.75rem;white-space:nowrap">10% to 25%</td><td style="text-align:right;padding-left:.75rem;white-space:nowrap">20 to 55</td></tr><tr><td>Central administration</td><td style="text-align:right;padding-left:.75rem;white-space:nowrap">83</td><td style="text-align:right;padding-left:.75rem;white-space:nowrap">30% to 50%</td><td style="text-align:right;padding-left:.75rem;white-space:nowrap">25 to 40</td></tr></tbody></table></div>
+        <p><strong>About $25 million to $60 million a year</strong> after paying for AI tools and training. That is enough for a raise of about $5,700 to $13,600 for every one of the District's 4,404 teachers, or about 300 to 750 more teachers and smaller classes.</p>
+        <p class="src" style="font-size:.82rem;color:var(--ink-2)">These are my estimates, not District figures. Staff counts are TEA data via <a href="https://www-v2.har.com/Lydia/tools/school/district_detail/043905/frisco-isd" target="_blank" rel="noopener">HAR.com</a>. The shares, a cost of $40,000 to $175,000 per position with benefits depending on the job, and $10 million to $15 million a year for AI tools are my assumptions. Special education aides required by a student's plan are not counted. One of my first requests as a trustee would be the District's payroll by job, so these numbers can be checked.</p>
+      </div>
       <p><strong>With guardrails.</strong> AI adoption is a leadership job, not a software purchase. Student data stays protected under federal privacy law, a person reviews every decision about a student, every AI tool is approved by policy before it's used, and the District reports what each tool saves, so this is measured progress, not AI for show.</p>
       <p class="src" style="font-size:.82rem;color:var(--ink-2)">Source: District budget workbooks, function 41 (General Administration), <a href="#budget">table above</a>.</p>
     </div>
